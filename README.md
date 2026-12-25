@@ -1,6 +1,6 @@
-# Automação JMI (BlueSkyVue) → InspectorADE
+# Automação de cadastro de trabalhos (B)
 
-App para Mac que cadastra no InspectorADE os trabalhos do Dashboard da JMI no BlueSkyVue. Ele copia os dados do pedido, preenche as instruções padrão, não duplica trabalhos que já existem e gera um relatório da rodada em PDF.
+App para Mac que copia trabalhos de um sistema e cadastra em outro. Ele lê os dados do pedido, preenche as instruções padrão, não duplica trabalhos que já existem e gera um relatório da rodada em PDF.
 
 ## Instalar ou atualizar
 
@@ -16,16 +16,13 @@ O instalador baixa a versão mais nova, instala em **Aplicativos** e abre o app.
 
 ## Primeiro uso
 
-1. Faça login no BlueSkyVue e no InspectorADE dentro do app. O app pergunta se quer memorizar a senha, que fica no Chaveiro do macOS.
-2. Rode primeiro no **Modo teste**: ele preenche o formulário, mas não salva nada. Trabalhos que já existem no InspectorADE não são preenchidos e aparecem no relatório com o motivo.
+1. Faça login nos dois sistemas dentro do app. O app pergunta se quer memorizar a senha, que fica no Chaveiro do macOS.
+2. Rode primeiro no **Modo teste**: ele preenche o formulário, mas não salva nada. Trabalhos que já existem no sistema de destino não são preenchidos e aparecem no relatório com o motivo.
 3. Quando estiver tudo certo, use o **Modo autônomo**.
 
-Os relatórios ficam em `~/Library/Application Support/Automacao JMI/Relatorios`. O botão **Relatórios** no app abre essa pasta.
+O botão **Relatórios** no app abre a pasta em que eles ficam.
 
 ## Desinstalar
 
-```bash
-rm -rf "/Applications/Automacao JMI.app" "$HOME/Applications/Automacao JMI.app"
-# para apagar também senhas, instruções e relatórios:
-rm -rf "$HOME/Library/Application Support/Automacao JMI"
-```
+1. Feche o app e arraste o ícone dele, em **Aplicativos**, para o Lixo.
+2. Para apagar também senhas, instruções e relatórios, abra no Finder a pasta `~/Library/Application Support` e apague só a pasta que tem o mesmo nome do app.
